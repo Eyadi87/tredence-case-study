@@ -1,1 +1,0 @@
-# tredence-case-study
